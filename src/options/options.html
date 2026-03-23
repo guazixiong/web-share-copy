@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>网页摘要复制助手设置</title>
+    <link rel="stylesheet" href="./options.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="panel">
+        <h1>网页摘要复制助手</h1>
+        <p class="description">选择右键菜单后，插件会把选中的文字、网页标题和链接复制到剪贴板。</p>
+
+        <fieldset class="field-group">
+          <legend>默认输出模式</legend>
+          <label class="option">
+            <input type="radio" name="defaultOutputMode" value="text" checked disabled />
+            <span>
+              <strong>文字</strong>
+              <small>复制为文本，格式为摘要 + 标题 + 链接</small>
+            </span>
+          </label>
+        </fieldset>
+
+        <p class="status" id="status" role="status" aria-live="polite">当前版本仅支持文字复制。</p>
+      </section>
+    </main>
+
+    <script src="./options.js"></script>
+  </body>
+</html>
